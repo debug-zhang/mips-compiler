@@ -98,3 +98,7 @@ cmake . && make
 ＜写语句＞  ::= printf '(' ＜字符串＞,＜表达式＞ ')'| printf '('＜字符串＞ ')'| printf '('＜表达式＞')'
 
 ＜返回语句＞  ::=  return['('＜表达式＞')']  
+
+## License
+
+This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
