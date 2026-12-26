@@ -1,5 +1,9 @@
 # MIPS Compiler
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Opted Out](https://img.shields.io/badge/Anthropic_Claude-Opted_Out-dc2626.svg)](./CLAUDE.md)
+<!-- no-claude-badge:end -->
+
 ## Features
 - Source Code: Persuade C (similar to C, but simplified for teaching purpose.)
 - Object Code: MIPS-32
